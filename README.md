@@ -1,69 +1,73 @@
-<h1 align="center">Hi 👋, I'm Sanjai Prakash</h1>
-<h3 align="center">Backend & Full Stack Developer | MERN | Java | SQL</h3>
+# Hi, I'm Sanjai Prakash M 👋
 
-<p align="center">
-  Passionate about building scalable backend systems, full-stack applications, and solving real-world problems through code.
-</p>
+### Full Stack Developer | MERN Stack | Java | SQL
 
----
+I'm a Computer Science and Engineering student passionate about building web applications and solving real-world problems through technology.
 
-## 🚀 About Me
-- 💻 Backend & Full Stack Developer
-- 🌱 Currently learning **System Design, Spring Boot, Docker**
-- 🔭 Working on real-world projects
-- 🧠 Practicing DSA and problem solving
-- 🎯 Open to internship opportunities
+- 💻 Interested in Full Stack Development and Backend Development.
+- 🌱 Experienced with building applications using the MERN stack.
+- 🧠 Interested in Data Structures, OOPs and Database Management Systems.
+- 🚀 Always looking to improve my development and problem-solving skills.
 
 ---
 
-## 🛠 Tech Stack
+### 🛠️ Technical Skills
 
-### Languages
-- Java
-- JavaScript
-- SQL
+**Programming Languages**
+- Java | JavaScript | C
 
-### Frontend
-- React.js
-- HTML
-- CSS
-- Tailwind CSS
+**Frontend Development**
+- React.js | HTML | CSS
 
-### Backend
-- Node.js
-- Express.js
-- Spring Boot
+**Backend Development**
+- Node.js | Express.js
 
-### Database
-- MySQL
-- MongoDB
+**Databases**
+- MongoDB | MySQL
 
-### Tools
-- Git
-- GitHub
-- Postman
-- VS Code
+**Tools**
+- Git | GitHub
 
 ---
 
-## 📌 Featured Projects
-### 1. E-commerce Application
-Built a full-stack e-commerce platform using MERN stack.
+### 🚀 Featured Projects
 
-### 2. Task Management API
-REST API with authentication and database integration.
+**1. Donation and Charity Management Platform**
 
-### 3. Web Scraper
-Automation/scraping project for collecting dynamic website data.
+*React.js | Node.js | Express.js | MongoDB*
+
+- Developed a full-stack platform where users can contribute funds and request financial assistance.
+- Implemented an admin verification system to validate donation requests.
+- Designed a leaderboard to recognize top donors.
+
+**2. Local Service Finder**
+
+*React.js | Node.js | Express.js | MongoDB*
+
+- Built a web application that helps users find local service providers.
+- Implemented rating-based filtering to help users choose suitable providers.
+- Developed an admin verification module to improve the reliability of service listings.
 
 ---
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+### 🎓 Education
+
+**B.E. Computer Science and Engineering**  
+Kongu Engineering College | 2023 – 2027
 
 ---
 
-## 🌐 Connect With Me
-- LinkedIn: [Your LinkedIn Link](https://www.linkedin.com/in/sanjai-prakash-m13/)
-- Portfolio: Your Portfolio Link
-- Email: sanjaiprakashmk@gmail.com
+### 📜 Certifications
+
+- Java Certified Foundations Associate — May 2026
+
+---
+
+### 📫 Connect With Me
+
+- **Email:** sanjaiprakashmk@gmail.com
+- **GitHub:** [Sanjai-Prakash-M](https://github.com/Sanjai-Prakash-M)
+
+---
+
+⭐ *Interested in building useful software and continuously learning new technologies.*
