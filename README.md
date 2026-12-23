@@ -28,8 +28,6 @@
 
 <h2><strong>About Me</strong></h2>
 
-## About Me
-
 I am a **Computer Science Engineering** undergraduate at **Kongu Engineering College**, passionate about building **AI-powered applications** and **full-stack software solutions** that address real-world challenges.
 
 I have hands-on experience with **Python, Large Language Models (LLMs), LangChain, and LangGraph**, along with knowledge of **Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), Tool Calling, and Human-in-the-Loop (HITL) workflows**.
