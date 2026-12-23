@@ -41,7 +41,9 @@ I am a **Computer Science Engineering** undergraduate at **Kongu Engineering Col
 <h3><strong>Languages</strong></h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" alt="Python, Java and JavaScript"/>
+  <img src="./assets/tech/python.svg" width="68" height="66" alt="Python"/>
+  <img src="./assets/tech/java.svg" width="68" height="66" alt="Java"/>
+  <img src="./assets/tech/javascript.svg" width="68" height="66" alt="JavaScript"/>
 </p>
 
 <h3><strong>AI &amp; Agentic AI Frameworks</strong></h3>
@@ -67,19 +69,26 @@ I am a **Computer Science Engineering** undergraduate at **Kongu Engineering Col
 <h3><strong>Web Development</strong></h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css&theme=dark" alt="React, Node.js, Express, HTML and CSS"/>
+  <img src="./assets/tech/react.svg" width="68" height="66" alt="React.js"/>
+  <img src="./assets/tech/nodejs.svg" width="68" height="66" alt="Node.js"/>
+  <img src="./assets/tech/express.svg" width="68" height="66" alt="Express.js"/>
+  <img src="./assets/tech/html5.svg" width="68" height="66" alt="HTML5"/>
+  <img src="./assets/tech/css3.svg" width="68" height="66" alt="CSS3"/>
 </p>
 
 <h3><strong>Databases</strong></h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB and MySQL"/>
+  <img src="./assets/tech/mongodb.svg" width="68" height="66" alt="MongoDB"/>
+  <img src="./assets/tech/mysql.svg" width="68" height="66" alt="MySQL"/>
 </p>
 
 <h3><strong>Developer Tools</strong></h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code"/>
+  <img src="./assets/tech/git.svg" width="68" height="66" alt="Git"/>
+  <img src="./assets/tech/github.svg" width="68" height="66" alt="GitHub"/>
+  <img src="./assets/tech/vscode.svg" width="68" height="66" alt="VS Code"/>
 </p>
 
 ---
@@ -108,18 +117,16 @@ An intelligent scheduling agent that checks calendar availability, proposes opti
 - **FastAPI** backend, **Google OAuth 2.0** auth, and interactive **Streamlit** UI.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite&theme=dark" height="36" alt="Python, FastAPI, SQLite"/>
-  &nbsp;
-  <img src="./assets/ui/icon-langchain.svg" width="36" height="36" alt="LangChain" title="LangChain"/>
-  &nbsp;
-  <img src="./assets/ui/icon-langgraph.svg" width="36" height="36" alt="LangGraph" title="LangGraph"/>
-  &nbsp;
-  <img src="./assets/ui/icon-streamlit.svg" width="36" height="36" alt="Streamlit" title="Streamlit"/>
-  &nbsp;
-  <img src="./assets/ui/icon-google.svg" width="36" height="36" alt="Google APIs" title="Google APIs"/>
+  <img src="./assets/tech/python.svg" width="58" height="56" alt="Python"/>
+  <img src="./assets/tech/langchain.svg" width="58" height="56" alt="LangChain"/>
+  <img src="./assets/tech/langgraph.svg" width="58" height="56" alt="LangGraph"/>
+  <img src="./assets/tech/fastapi.svg" width="58" height="56" alt="FastAPI"/>
+  <img src="./assets/tech/streamlit.svg" width="58" height="56" alt="Streamlit"/>
+  <img src="./assets/tech/sqlite.svg" width="58" height="56" alt="SQLite"/>
+  <img src="./assets/tech/google.svg" width="58" height="56" alt="Google APIs"/>
 </p>
 
-<sub>Python · LangChain · LangGraph · FastAPI · Streamlit · SQLite · Google APIs · OpenRouter</sub>
+<sub>Also uses: OpenRouter</sub>
 
 <br/><br/>
 
@@ -147,12 +154,16 @@ A full-stack discovery platform connecting users with trusted local service prov
 - **Admin verification module** validates listings to improve trust & reliability.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,html,css&theme=dark" height="36" alt="React.js, Node.js, Express.js, MongoDB, JavaScript, HTML5, CSS3"/>
+  <img src="./assets/tech/react.svg" width="58" height="56" alt="React.js"/>
+  <img src="./assets/tech/nodejs.svg" width="58" height="56" alt="Node.js"/>
+  <img src="./assets/tech/express.svg" width="58" height="56" alt="Express.js"/>
+  <img src="./assets/tech/mongodb.svg" width="58" height="56" alt="MongoDB"/>
+  <img src="./assets/tech/javascript.svg" width="58" height="56" alt="JavaScript"/>
+  <img src="./assets/tech/html5.svg" width="58" height="56" alt="HTML5"/>
+  <img src="./assets/tech/css3.svg" width="58" height="56" alt="CSS3"/>
 </p>
 
-<sub>React.js · Node.js · Express.js · MongoDB · JavaScript · HTML5 · CSS3</sub>
-
-<br/><br/>
+<br/>
 
 <a href="https://github.com/Sanjai-Prakash-M?tab=repositories">
   <img src="./assets/ui/btn-p2.svg" alt="Explore Repositories"/>
