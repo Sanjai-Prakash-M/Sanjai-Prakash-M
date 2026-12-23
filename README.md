@@ -1,140 +1,175 @@
-<div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Sanjai Prakash M, AI developer. Agent loop: observe, reason, approve, act" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=AI+Agent+Developer;LangChain+%7C+LangGraph+%7C+RAG+%7C+MCP;Full-stack+with+React+and+Node.js;Human-in-the-loop+by+design" alt="Typing introduction" />
+\<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sanjai-prakash-m13/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjaiprakashmk@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/SANJAI_PRAKASH_13/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjai-Prakash-M)
+# 👋 Hi, I'm Sanjai Prakash M
 
-![Profile views](https://komarev.com/ghpvc/?username=Sanjai-Prakash-M&color=7c3aed&style=flat-square&label=Profile+views)
+### Computer Science Engineering Student | Aspiring AI Engineer
 
-[About](#about-me) | [Agent](#how-my-agents-work) | [Stack](#tech-stack) | [Projects](#projects) | [Problem solving](#problem-solving) | [Stats](#github-activity)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI+%26+Agentic+AI+Enthusiast;Building+AI-Powered+Applications;Exploring+LLMs+%26+AI+Agents;Full+Stack+Developer;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Agentic+AI+Enthusiast;Building+AI-Powered+Applications;Exploring+LLMs+%26+AI+Agents;Full+Stack+Developer;Always+Learning+Something+New)!" alt="Typing SVG" />
 
-</div>
+\<p>   \<a href="[https://github.com/Sanjai-Prakash-M](https://github.com/Sanjai-Prakash-M)">     \<img src="[https://komarev.com/ghpvc/?username=Sanjai-Prakash-M&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Sanjai-Prakash-M\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile views"/>   \</a>   \<a href="[https://github.com/Sanjai-Prakash-M?tab=followers](https://github.com/Sanjai-Prakash-M?tab=followers)">     \<img src="[https://img.shields.io/github/followers/Sanjai-Prakash-M?style=for-the-badge&logo=github&color=blue](https://img.shields.io/github/followers/Sanjai-Prakash-M?style=for-the-badge\&logo=github\&color=blue)" alt="Followers"/>   \</a> \</p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\</div>
 
-## About me
+---
 
-<img align="right" width="300" src="assets/robot.svg" alt="Animated robot coding" />
+## 🚀 About Me
 
-```python
-class Sanjai:
-    role      = "AI Developer"
-    education = "B.E. CSE, Kongu Engineering College"
-    builds    = ["AI agents", "LLM apps", "full-stack web apps"]
-    interests = ["Agentic AI", "LLMs", "DBMS", "OOP"]
+🎓 Computer Science and Engineering student at **Kongu Engineering College**.
 
-    def goal(self):
-        return "Contribute to real-world AI and software projects"
-```
+🤖 Interested in Artificial Intelligence, Large Language Models (LLMs), and Agentic AI.
 
-<br clear="right" />
+🧠 Exploring intelligent AI agents using Python, LangChain, and LangGraph.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+💻 Experienced in developing full-stack applications using React.js, Node.js, and MongoDB.
 
-## How my agents work
+⚡ Interested in building practical AI-powered applications that solve real-world problems.
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal showing an agent scheduling a meeting with human approval" />
+🌱 Continuously learning new technologies and improving my problem-solving skills.
 
-```mermaid
-flowchart LR
-    U([User request]) --> P[LLM plans]
-    P --> T{Sensitive action?}
-    T -- No --> R[Run tool]
-    T -- Yes --> H{Human approval}
-    H -- Approve or edit --> R
-    H -- Reject --> P
-    R --> D([Response])
-```
+🎯 **Career Goal:** To become an AI Engineer and build intelligent, autonomous applications.
 
-<details>
-<summary><b>Ask my profile: why human-in-the-loop?</b></summary>
-<br>
-Sending an email or creating a calendar event is hard to undo. My agent pauses, saves its state, and waits for a person to approve, edit or reject the action.
-</details>
+---
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## 💻 Tech Stack & Skills
 
-## Tech stack
+### 👨‍💻 Programming Languages
 
-<div align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js&theme=dark](https://skillicons.dev/icons?i=python,java,js\&theme=dark)" />
+\</p>
 
-<img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express,fastapi,html,css,mongodb,mysql,sqlite,git,github,vscode&perline=8" alt="Python, Java, JavaScript, React, Node.js, Express, FastAPI, HTML, CSS, MongoDB, MySQL, SQLite, Git, GitHub, VS Code" />
+### 🤖 AI & Agentic AI
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-0891B2?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-059669?style=for-the-badge)
-![HITL](https://img.shields.io/badge/Human_in_the_Loop-D97706?style=for-the-badge)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/RAG-0078D4?style=for-the-badge](https://img.shields.io/badge/RAG-0078D4?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MCP-8A2BE2?style=for-the-badge](https://img.shields.io/badge/MCP-8A2BE2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tool_Calling-FF9800?style=for-the-badge](https://img.shields.io/badge/Tool_Calling-FF9800?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Human_in_the_Loop-00A67E?style=for-the-badge](https://img.shields.io/badge/Human_in_the_Loop-00A67E?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>
+\</p>
 
-</div>
+### 🌐 Web Development
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs,express\&theme=dark)"/>
+\</p>
 
-## Projects
+### 🗄️ Databases
 
-<img src="assets/meeting.svg" width="100%" alt="AI Meeting Assistant flow" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,sqlite\&theme=dark)"/>
+\</p>
 
-<details open>
-<summary><b>🤖 Autonomous AI Meeting Assistant</b></summary>
+### 🛠️ Tools & Platforms
 
-- Checks calendar availability, suggests slots, creates events, and drafts and sends emails through tool calling
-- Human approval workflows with SQLite checkpointing
-- FastAPI endpoints, Google OAuth 2.0 and a Streamlit interface
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,fastapi&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,fastapi\&theme=dark)"/>
+\</p>
 
-`Python` `LangChain` `LangGraph` `OpenRouter` `Google Calendar API` `Gmail API`
-</details>
+---
 
-<img src="assets/finder.svg" width="100%" alt="Local Service Finder flow" />
+## 🔥 Featured Projects
 
-<details>
-<summary><b>📍 Local Service Finder</b> (Jul 2025 to Nov 2025)</summary>
+### 1. 🤖 Autonomous AI Meeting Assistant
 
-- Full-stack app to discover local service providers
-- Rating-based filtering
-- Admin module to verify providers
+**Human-in-the-Loop AI Agent**
 
-`React.js` `Express.js` `Node.js` `MongoDB`
-</details>
+An autonomous AI scheduling assistant that helps users manage meetings and calendar activities through intelligent tool calling.
 
-[Browse all my repositories](https://github.com/Sanjai-Prakash-M?tab=repositories)
+**Technologies:**
+`Python` `LangChain` `LangGraph` `SQLite` `FastAPI` `Streamlit` `Google Calendar API` `Gmail API` `OpenRouter`
 
-<img src="assets/divider.svg" width="100%" alt="" />
+**Key Features:**
 
-## Problem solving
+- 📅 Checks calendar availability and suggests suitable meeting slots.
+- 🤖 Uses AI agents and tool calling to automate scheduling workflows.
+- 🔐 Implements Human-in-the-Loop approval to approve, edit, or reject sensitive actions.
+- 💾 Uses SQLite checkpointing to maintain workflow state.
+- 🔑 Integrates Google OAuth 2.0 authentication.
 
-<div align="center">
+🔗 [View Project Repository](https://github.com/Sanjai-Prakash-M/REPLACE_WITH_REPOSITORY_NAME)
 
-<a href="https://leetcode.com/u/SANJAI_PRAKASH_13/">
-  <img src="https://leetcard.jacoblin.cool/SANJAI_PRAKASH_13?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics" />
-</a>
+🎬 [Project Demo Video](REPLACE_WITH_DEMO_VIDEO_LINK)
 
-</div>
+---
 
-<img src="assets/divider.svg" width="100%" alt="" />
+### 2. 🌍 Local Service Finder
 
-## GitHub activity
+A full-stack web application that helps users discover and select suitable local service providers.
 
-<div align="center">
+**Technologies:**
+`React.js` `Node.js` `Express.js` `MongoDB` `JavaScript` `HTML` `CSS`
 
-<img height="170" src="profile/stats.svg" alt="GitHub statistics" />
-<img height="170" src="profile/top-langs.svg" alt="Most used languages" />
+**Key Features:**
 
-<img src="https://streak-stats.demolab.com?user=Sanjai-Prakash-M&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+- 🔎 Helps users discover local service providers.
+- ⭐ Implements rating-based filtering.
+- 🛡️ Includes an admin verification module to validate service providers.
+- 📊 Improves the reliability of service listings.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjai-Prakash-M&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+🔗 [View Project Repository](https://github.com/Sanjai-Prakash-M/REPLACE_WITH_REPOSITORY_NAME)
 
-<img width="100%" src="profile/snake.svg" alt="Snake eating my contributions" />
+🎬 [Project Demo Video](REPLACE_WITH_DEMO_VIDEO_LINK)
 
-</div>
+---
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## 📊 GitHub Statistics
 
-## Certification
+\<div align="center">
 
-Java Certified Foundations Associate (May 2026)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sanjai-Prakash-M&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sanjai-Prakash-M\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sanjai-Prakash-M&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sanjai-Prakash-M\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjai-Prakash-M&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjai-Prakash-M\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🏆 Achievements & Certifications
+
+🏅 **Java Certified Foundations Associate** — May 2026
+
+🎓 B.E. Computer Science and Engineering — Kongu Engineering College
+
+---
+
+## 🎯 Areas of Interest
+
+- 🤖 AI Agent Development
+- 🧠 Large Language Models (LLMs)
+- 🔗 Agentic AI and Workflow Automation
+- 📚 Retrieval-Augmented Generation (RAG)
+- 🗄️ Database Management Systems
+- 💡 Object-Oriented Programming
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/Sanjai-Prakash-M](https://github.com/Sanjai-Prakash-M)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME/](https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:sanjaiprakashmk\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💬 Developer Mindset
+
+*"Building today, innovating tomorrow."*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:0077FF,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6A5ACD,50:0077FF,100:00D9FF\&height=120\&section=footer)"/>
+
+\</div>
