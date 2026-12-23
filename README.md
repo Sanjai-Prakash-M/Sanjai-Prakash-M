@@ -38,7 +38,7 @@ I also work with full-stack technologies, including **React.js, Node.js, Express
 
 <h2><strong>Tech Stack</strong></h2>
 
-<h3><strong>Languages</strong></h3>
+<h3><strong>Programming Languages</strong></h3>
 
 <p>
   <img src="./assets/tech/python.svg" width="68" height="66" alt="Python"/>
