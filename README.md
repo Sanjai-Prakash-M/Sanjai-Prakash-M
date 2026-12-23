@@ -133,6 +133,14 @@ A full-stack web application that helps users discover local service providers a
 
 ---
 
+## Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Sanjai-Prakash-M/Sanjai-Prakash-M/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+</div>
+
+---
+
 <div align="center">
 
 **Thanks for visiting my profile.**
