@@ -1,158 +1,239 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:7F00FF,50:00C6FF,100:FF00CC&text=SANJAI%20PRAKASH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEERING%20%7C%20AGENTIC%20AI%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=14&descAlignY=58&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:6A11CB,50:2575FC,100:00D4FF&text=SANJAI%20PRAKASH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20IN%20THE%20MAKING&descSize=17&descAlignY=59&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Hello+World!+I'm+Sanjai+Prakash+%F0%9F%91%8B;AI+%26+Agentic+AI+Enthusiast+%F0%9F%A4%96;Building+Intelligent+AI+Agents+%F0%9F%A7%A0;Turning+Ideas+Into+Real+Applications+%F0%9F%9A%80" />
+<a href="https://github.com/Sanjai-Prakash-M">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sanjai-prakash-m13/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:sanjaiprakashmk@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Sanjai-Prakash-M?tab=repositories">
+<img src="https://img.shields.io/badge/My_Projects-Explore-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Agentic+AI+Enthusiast;Building+Intelligent+AI+Agents;Exploring+LLMs+%2C+RAG+%26+MCP;Turning+Ideas+Into+Real+Applications" />
 
 <br/>
 
-<a href="https://github.com/Sanjai-Prakash-M"><img src="https://komarev.com/ghpvc/?username=Sanjai-Prakash-M&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" /></a>
-<a href="https://github.com/Sanjai-Prakash-M?tab=followers"><img src="https://img.shields.io/github/followers/Sanjai-Prakash-M?label=FOLLOWERS&style=for-the-badge&color=00C6FF&logo=github" /></a>
-<a href="https://github.com/Sanjai-Prakash-M?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-orange?style=for-the-badge&logo=github" /></a>
+<img src="https://komarev.com/ghpvc/?username=Sanjai-Prakash-M&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/Sanjai-Prakash-M?style=for-the-badge&logo=github&color=0078FF&label=FOLLOWERS"/>
 
 </div>
 
-👨‍💻 About Me
-
-<img align="right" width="180" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
-
-🎓 Computer Science Engineering student at Kongu Engineering College.
-
-🤖 Passionate about Artificial Intelligence and Agentic AI.
-
-🧠 Exploring LLMs, RAG, MCP and AI agent workflows.
-
-⚡ Building AI-powered applications using Python and modern AI frameworks.
-
-💻 Interested in full-stack development and backend engineering.
-
-🚀 Aspiring AI Engineer focused on solving real-world problems.
-
-<br clear="right"/>
-
-🧰 When I Code, I Rely On
-
-💻 Programming Languages
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
-</p>
-
-🤖 AI & Agentic AI
-
-<p align="left"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-7B42BC?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-0078D4?style=for-the-badge"/> <img src="https://img.shields.io/badge/MCP-8A2BE2?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/> <img src="https://img.shields.io/badge/Tool_Calling-FF9800?style=for-the-badge"/> <img src="https://img.shields.io/badge/Human_in_the_Loop-00A67E?style=for-the-badge"/> </p>
-
-🌐 Frontend & Backend Development
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,fastapi&theme=dark"/> </p>
-
-🗄️ Databases
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark"/> </p>
-
-⚙️ Tools & Platforms
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,googlecloud&theme=dark"/> </p>
-
-🚀 My Projects
+<h2 align="center">✨ ABOUT ME</h2>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="65%" valign="middle">
 
-<h3>🤖 Autonomous AI Meeting Assistant</h3>
+👋 Hey there! I'm Sanjai Prakash
 
-<img src="https://img.shields.io/badge/AI-Agent-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HITL-00A67E?style=for-the-badge"/>
+🎓 Computer Science Engineering student at Kongu Engineering College.
 
-An intelligent scheduling agent that automates meeting workflows with human approval.
+🤖 Passionate about Artificial Intelligence, Agentic AI and Large Language Models.
 
-Features
+🧠 Exploring intelligent AI agents, RAG pipelines, MCP and workflow automation.
 
-📅 Calendar availability checking
+💻 Building AI-powered applications and full-stack web solutions.
 
-🤖 Intelligent meeting scheduling
+⚡ Interested in designing intelligent systems that solve practical real-world problems.
 
-🔐 Human-in-the-Loop approval
+🚀 Working towards becoming an AI Engineer.
 
-💾 SQLite checkpointing
+<br/>
 
-📧 Gmail integration
+<img src="https://img.shields.io/badge/Focus-AI%20Engineering-7B42BC?style=flat-square"/> <img src="https://img.shields.io/badge/Domain-Agentic%20AI-00A6ED?style=flat-square"/> <img src="https://img.shields.io/badge/Approach-Continuous%20Learning-00A67E?style=flat-square"/>
 
-Stack: Python, LangChain, LangGraph, FastAPI, SQLite, Streamlit.
+</td> <td width="35%" align="center" valign="middle">
 
-<a href="https://github.com/Sanjai-Prakash-M">🔗 Explore my repositories</a>
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="100%" alt="Developer coding animation"/>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-<h3>🌍 Local Service Finder</h3>
-
-<img src="https://img.shields.io/badge/Full--Stack-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Web_Application-FF9800?style=for-the-badge"/>
-
-A full-stack platform for discovering and selecting local service providers.
-
-Features
-
-🔎 Local service discovery
-
-⭐ Rating-based filtering
-
-🛡️ Admin verification module
-
-📊 Reliable service listings
-
-Stack: React.js, Node.js, Express.js, MongoDB, JavaScript.
-
-<a href="https://github.com/Sanjai-Prakash-M">🔗 Explore my repositories</a>
+Think • Build • Innovate
 
 </td> </tr> </table>
 
-📊 GitHub Analytics
+<h2 align="center">🛠️ TECHNICAL ARSENAL</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanjai-Prakash-M&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
+
+🤖 AI & AGENTIC AI
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-7B42BC?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-0078D4?style=for-the-badge"/> <img src="https://img.shields.io/badge/MCP-9B59B6?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/> <img src="https://img.shields.io/badge/Tool_Calling-FF9800?style=for-the-badge"/> <img src="https://img.shields.io/badge/Human_in_the_Loop-00A67E?style=for-the-badge"/>
+
+🌐 WEB DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,fastapi&theme=dark"/>
+
+🗄️ DATABASES
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark"/>
+
+⚙️ TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+
+</div>
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table> <tr> <td width="50%" valign="top">
+
+<div align="center">
+
+🤖 Autonomous AI Meeting Assistant
+
+<img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge"/> <img src="https://img.shields.io/badge/HITL-00A67E?style=for-the-badge"/>
+
+</div>
+
+An autonomous AI scheduling assistant that manages meeting workflows using intelligent agents and human approval.
+
+✨ Highlights
+
+📅 Real-time calendar availability checking.
+
+🤖 Intelligent meeting slot suggestions.
+
+📧 Gmail and Google Calendar integration.
+
+🔐 Human approval before sensitive actions.
+
+💾 SQLite workflow checkpointing.
+
+🔑 Google OAuth 2.0 authentication.
+
+Tech Stack
+
+Python LangChain LangGraph FastAPI SQLite Streamlit OpenRouter
+
+<div align="center">
+
+<a href="https://github.com/Sanjai-Prakash-M?tab=repositories"> <img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github"/> </a>
+
+</div>
+
+</td> <td width="50%" valign="top">
+
+<div align="center">
+
+🌍 Local Service Finder
+
+<img src="https://img.shields.io/badge/Full_Stack-0078D4?style=for-the-badge"/> <img src="https://img.shields.io/badge/Web_Development-FF9800?style=for-the-badge"/>
+
+</div>
+
+A full-stack platform that helps users discover and select suitable local service providers.
+
+✨ Highlights
+
+🔎 Discover local service providers.
+
+⭐ Rating-based service filtering.
+
+🛡️ Admin verification of service providers.
+
+📊 Reliable service listings.
+
+🌐 Full-stack web application.
+
+Tech Stack
+
+React.js Node.js Express.js MongoDB JavaScript HTML CSS
+
+<div align="center">
+
+<a href="https://github.com/Sanjai-Prakash-M?tab=repositories"> <img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github"/> </a>
+
+</div>
+
+</td> </tr> </table>
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanjai-Prakash-M&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img width="49%" src="https://streak-stats.demolab.com?user=Sanjai-Prakash-M&theme=tokyonight&hide_border=true"/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjai-Prakash-M&layout=compact&theme=tokyonight&hide_border=true"/>
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjai-Prakash-M&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 </div>
 
-🐍 Contribution Activity
+<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sanjai-Prakash-M/Sanjai-Prakash-M/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/Sanjai-Prakash-M/Sanjai-Prakash-M/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
-🏆 Certifications & Education
+<h2 align="center">🎓 EDUCATION & CERTIFICATIONS</h2>
 
-<p>
-<img src="https://img.shields.io/badge/Java-Certified_Foundations_Associate-FF6B00?style=for-the-badge&logo=java&logoColor=white"/>
-</p>
+<table> <tr> <td width="12%" align="center">
 
-🎓 B.E. Computer Science and Engineering — Kongu Engineering College.
+<img src="https://img.shields.io/badge/🎓-Education-0078D4?style=for-the-badge"/>
 
-🌟 Connect With Me
+</td> <td width="88%">
+
+Kongu Engineering College
+
+Bachelor of Engineering – Computer Science and Engineering
+
+📅 September 2023 – Present
+
+</td> </tr> <tr> <td align="center">
+
+<img src="https://img.shields.io/badge/🏅-Certificate-8A2BE2?style=for-the-badge"/>
+
+</td> <td>
+
+Java Certified Foundations Associate
+
+Certification
+
+📅 May 2026
+
+</td> </tr> </table>
+
+<h2 align="center">🎯 AREAS OF INTEREST</h2>
 
 <div align="center">
 
-<a href="https://github.com/Sanjai-Prakash-M"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/AI_Agent_Development-8A2BE2?style=for-the-badge"/> <img src="https://img.shields.io/badge/Large_Language_Models-0078D4?style=for-the-badge"/> <img src="https://img.shields.io/badge/Agentic_AI-00A67E?style=for-the-badge"/> <img src="https://img.shields.io/badge/DBMS-FF9800?style=for-the-badge"/> <img src="https://img.shields.io/badge/OOPS-E91E63?style=for-the-badge"/>
 
-<a href="https://www.linkedin.com/in/sanjai-prakash-m13/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
+</div>
 
-<a href="mailto:sanjaiprakashmk@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/> </a>
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="https://github.com/Sanjai-Prakash-M"> <img src="https://img.icons8.com/fluency/64/github.png" width="55" alt="GitHub"/> </a> &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/sanjai-prakash-m13/"> <img src="https://img.icons8.com/fluency/64/linkedin.png" width="55" alt="LinkedIn"/> </a> &nbsp;&nbsp;&nbsp; <a href="mailto:sanjaiprakashmk@gmail.com"> <img src="https://img.icons8.com/fluency/64/gmail.png" width="55" alt="Gmail"/> </a>
+
+<br/>
+
+Feel free to explore my repositories and connect with me!
 
 </div>
 
 <div align="center">
 
-💡 "Code. Create. Innovate. Repeat."
+💜 "Building Intelligent Solutions, One Innovation at a Time."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00C6FF,100:FF00CC&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00D4FF&height=130&section=footer"/>
 
 </div>
