@@ -28,11 +28,13 @@
 
 <h2><strong>About Me</strong></h2>
 
-I am a **Computer Science Engineering** undergraduate at **Kongu Engineering College** focused on building **AI-powered applications** and **full-stack software** that solve practical, real-world problems.
+## About Me
 
-- **AI & Agentic Workflows:** Hands-on experience building autonomous agents and tool-calling workflows with **Python**, **LangChain**, and **LangGraph**.
-- **Full-Stack Engineering:** Building end-to-end web applications with **React.js**, **Node.js**, **Express.js**, **FastAPI**, **MongoDB**, and **MySQL**.
-- **Exploring Next:** Diving deeper into **Large Language Models (LLMs)**, **RAG**, **MCP**, and reliable **Human-in-the-Loop** systems.
+I am a **Computer Science Engineering** undergraduate at **Kongu Engineering College**, passionate about building **AI-powered applications** and **full-stack software solutions** that address real-world challenges.
+
+I have hands-on experience with **Python, Large Language Models (LLMs), LangChain, and LangGraph**, along with knowledge of **Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), Tool Calling, and Human-in-the-Loop (HITL) workflows**.
+
+I also work with full-stack technologies, including **React.js, Node.js, Express.js, FastAPI, MongoDB, and MySQL**, to develop scalable and practical end-to-end applications.
 
 ---
 
