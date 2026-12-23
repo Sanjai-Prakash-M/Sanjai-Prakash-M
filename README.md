@@ -180,10 +180,6 @@ A full-stack discovery platform connecting users with trusted local service prov
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F172A,50:4C1D95,100:0284C7" width="100%" alt="Profile footer banner"/>
-
-**Thanks for visiting my profile.**
-
-*Learn continuously · Build thoughtfully · Solve real problems*
+<img src="https://capsule-render.vercel.app/api?type=waving&height=135&section=footer&color=0:0F172A,50:4C1D95,100:0284C7&text=Thanks%20for%20visiting%20my%20profile.&fontSize=20&fontColor=FFFFFF&fontAlignY=60&desc=Learn%20continuously%20%C2%B7%20Build%20thoughtfully%20%C2%B7%20Solve%20real%20problems&descSize=12&descAlignY=79" width="100%" alt="Thanks for visiting my profile. Learn continuously · Build thoughtfully · Solve real problems"/>
 
 </div>
